@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registro de Usuarios</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+    <div class="contenedor">
+    <h2>Formulario de registros</h2>
+    <p class="Descripción">
+        Complete los datos en pantalla para crear una cuenta.
+
+    </p>
+
+    <form action="guardar_usuario.php" method="POST">
+
+        <div class="grupo">
+            <label for="Nombre">Nombre</label>
+            <input type="text" id="Nombre" name="Nombre" required>
+        </div>
+
+        <div class="grupo">
+            <label for="Apellidos">Apellidos</label>
+            <input type="text" id="Apellidos" name="Apellidos" required>
+        </div>
+
+         <div class="grupo">
+            <label for="Correo">Correo Electónico</label>
+            <input type="email" id="Correo" name="Correo" required>
+        </div>
+
+         <div class="grupo">
+            <label for="Cedula">Cedula de identidad</label>
+            <input type="text" id="Cedula" name="Cedula" required>
+        </div>
+
+        <div class="grupo">
+            <label for="Password">Contraseña</label>
+            <input type="password" id="Password" name="Password" required>
+        </div>
+
+        <button type="submit">Registar</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
